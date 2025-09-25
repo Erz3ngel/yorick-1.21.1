@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "p": {
+      "item": "yorick:pink_garnet"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "   ",
+    " p ",
+    "s  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "yorick:chisel"
+  }
+}

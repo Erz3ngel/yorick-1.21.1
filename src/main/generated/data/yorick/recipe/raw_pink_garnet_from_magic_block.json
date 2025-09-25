@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "yorick:magic_block"
+    }
+  ],
+  "result": {
+    "count": 32,
+    "id": "yorick:raw_pink_garnet"
+  }
+}

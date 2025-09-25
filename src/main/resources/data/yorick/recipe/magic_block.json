@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "yorick:chisel"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "r": {
+      "item": "minecraft:end_rod"
+    }
+  },
+  "pattern": [
+    "NrN",
+    "rcr",
+    "NrN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "yorick:magic_block"
+  }
+}

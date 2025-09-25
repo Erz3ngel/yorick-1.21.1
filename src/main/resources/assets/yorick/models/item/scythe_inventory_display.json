@@ -1,0 +1,6 @@
+{
+  "parent": "yorick:item/scythe",
+  "textures": {
+    "layer0": "yorick:item/scythe_inventory"
+  }
+}

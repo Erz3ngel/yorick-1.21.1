@@ -1,0 +1,11 @@
+// 1.21.1	2025-09-24T03:15:51.7328895	yorick/Tags for minecraft:block
+243d620914963d6d5caefd3f95975d6271fa4fbe data\minecraft\tags\block\wooden_trapdoors.json
+738485933b5b7a51f3938f94e86a53c88eb872ca data\minecraft\tags\block\fence_gates.json
+32b13946c4cd1f944b029659ccce5fcb2adad4ff data\yorick\tags\block\needs_pink_garnet_tool.json
+1a183357e6bbd6bc4106ce0b52aa5c5c30458c10 data\minecraft\tags\block\wooden_doors.json
+1a183357e6bbd6bc4106ce0b52aa5c5c30458c10 data\minecraft\tags\block\doors.json
+a2d78b34e772d8f53aad9d7af9fc52fc9683b2fc data\minecraft\tags\block\mineable\pickaxe.json
+97080b70ad8ae9abe865cb468194840a98387dfa data\minecraft\tags\block\fences.json
+243d620914963d6d5caefd3f95975d6271fa4fbe data\minecraft\tags\block\trapdoors.json
+45cb81a97235f1a61d09ae2c322ee371d6fd513c data\minecraft\tags\block\needs_iron_tool.json
+31b4fa06cb7bd73771796d2d4ed3fe86bde82295 data\minecraft\tags\block\walls.json

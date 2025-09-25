@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "yorick:block/magic_block"
+    }
+  }
+}

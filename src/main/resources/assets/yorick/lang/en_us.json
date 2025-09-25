@@ -1,0 +1,48 @@
+{
+  "item.yorick.pink_garnet": "Pink Garnet",
+  "item.yorick.raw_pink_garnet": "Raw Pink Garnet",
+  "item.yorick.chisel": "Chisel",
+  "item.yorick.cauliflower": "Cauliflower",
+  "item.yorick.starlight_ashes": "Starlight Ashes",
+
+  "item.yorick.pink_garnet_sword": "Pink Garnet Sword",
+  "item.yorick.pink_garnet_pickaxe": "Pink Garnet Pickaxe",
+  "item.yorick.pink_garnet_shovel": "Pink Garnet Shovel",
+  "item.yorick.pink_garnet_axe": "Pink Garnet Axe",
+  "item.yorick.pink_garnet_hoe": "Pink Garnet Hoe",
+
+  "block.yorick.pink_garnet_block": "Block of Pink Garnet",
+  "block.yorick.raw_pink_garnet_block": "Block of Raw Pink Garnet",
+
+  "block.yorick.pink_garnet_ore": "Pink Garnet Ore",
+  "block.yorick.pink_garnet_deepslate_ore": "Pink Garnet Deepslate Ore",
+
+  "block.yorick.magic_block": "Magic Block",
+
+  "block.yorick.pink_garnet_stairs": "Pink Garnet Stairs",
+  "block.yorick.pink_garnet_slab": "Pink Garnet Slab",
+
+  "block.yorick.pink_garnet_button": "Pink Garnet Button",
+  "block.yorick.pink_garnet_pressure_plate": "Pink Garnet Pressure Plate",
+
+  "block.yorick.pink_garnet_fence": "Pink Garnet Fence",
+  "block.yorick.pink_garnet_fence_gate": "Pink Garnet Fence Gate",
+  "block.yorick.pink_garnet_wall": "Pink Garnet Wall",
+
+  "block.yorick.pink_garnet_door": "Pink Garnet Door",
+  "block.yorick.pink_garnet_trapdoor": "Pink Garnet Trapdoor",
+
+  "block.yorick.pink_garnet_lamp": "Pink Garnet Lamp",
+
+  "itemgroup.sharktrap.yorick": "Yorick",
+  "itemgroup.sharktrap.pink_garnet_items": "Yorick",
+
+  "tooltip.yorick.magic_block.tooltip": "This block is very, very §9MAGICAL§r",
+
+  "tooltip.yorick.chisel.shift_down": "This item chisels blocks into Bricks!",
+  "tooltip.yorick.chisel": "Press §eShift§r for more Information!",
+  "tooltip.yorick.cauliflower.tooltip": "Cauliflower",
+
+  "item.yorick.scythe": "Scythe"
+
+}

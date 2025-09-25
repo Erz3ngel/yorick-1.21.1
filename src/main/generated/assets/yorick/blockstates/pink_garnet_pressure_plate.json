@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "yorick:block/pink_garnet_pressure_plate"
+    },
+    "powered=true": {
+      "model": "yorick:block/pink_garnet_pressure_plate_down"
+    }
+  }
+}

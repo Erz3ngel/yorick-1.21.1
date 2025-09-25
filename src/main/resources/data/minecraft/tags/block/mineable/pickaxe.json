@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "yorick:pink_garnet_block",
+    "yorick:raw_pink_garnet_block",
+    "yorick:pink_garnet_ore",
+    "yorick:pink_garnet_deepslate_ore",
+    "yorick:magic_block"
+  ]
+}

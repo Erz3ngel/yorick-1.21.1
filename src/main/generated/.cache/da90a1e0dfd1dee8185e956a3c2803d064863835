@@ -1,0 +1,7 @@
+// 1.21.1	2025-09-24T03:15:51.7338918	yorick/Tags for minecraft:item
+45959fef7c4bcc2aa9dfc0aa1919651d7d0abfd1 data\minecraft\tags\item\axes.json
+c9f5d55085a824a4e892785ba2f5265cb7df772b data\minecraft\tags\item\pickaxes.json
+ed2d52f0e656fc1f7db5a28815dc9707ce5fd305 data\minecraft\tags\item\hoes.json
+c87eeacd684cc701bc00afeee80c1b9ff314ce88 data\yorick\tags\item\transformable_items.json
+eee62b86fcebbb0e6bd486f7c1c86129c4cac5bd data\minecraft\tags\item\shovels.json
+2fb5ad13852e637e8b02d785ae2e173d1ac9a4ef data\minecraft\tags\item\swords.json
